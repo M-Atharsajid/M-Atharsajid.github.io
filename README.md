@@ -1,16 +1,42 @@
-# React + Vite
+# Muhammad Athar Sajid — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, animated personal portfolio built with **React + Vite**.
 
-Currently, two official plugins are available:
+🔗 **Live site:** https://m-atharsajid.github.io/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Local development
 
-## React Compiler
+```bash
+npm install      # install dependencies
+npm run dev      # start the dev server (http://localhost:5173)
+npm run build    # production build into /dist
+npm run preview  # preview the production build locally
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Editing your content
 
-## Expanding the ESLint configuration
+All text, projects, skills, links, and contact details live in one file:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/data/profile.js
+```
+
+Edit that file and save — nothing else needs to change.
+
+## Deployment (GitHub Pages, automatic)
+
+This repo deploys itself via GitHub Actions on every push to `main`
+(see `.github/workflows/deploy.yml`).
+
+**First-time setup:**
+
+1. Create a GitHub repo named **`M-Atharsajid.github.io`** (empty — no README).
+2. Connect it and push:
+   ```bash
+   git remote add origin https://github.com/M-Atharsajid/M-Atharsajid.github.io.git
+   git push -u origin main
+   ```
+3. On GitHub: **Settings → Pages → Build and deployment → Source = "GitHub Actions"**.
+
+That's it. Every future `git push` rebuilds and redeploys the live site
+automatically. Watch progress under the repo's **Actions** tab.
